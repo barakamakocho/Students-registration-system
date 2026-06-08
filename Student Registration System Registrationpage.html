@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <title>Ordinary Level Student Registration System</title>
+    <style>
+        .input-field { display:block; margin:10px 0; padding:8px; width:300px; }
+        .name-fields { display:flex; gap:10px; }
+        .button-group { margin-top:20px; }
+        .button-group button { padding:10px 20px; margin-right:10px; }
+    </style>
+</head>
+<body>
+    <h1>Fomu ya Usajili wa Mwanafunzi</h1>
+    
+    <form>
+        <div class="name-fields">
+            <div>
+                <label>First Name:</label>
+                <input type="text" name="first_name" required>
+            </div>
+            <div>
+                <label>Middle Name:</label>
+                <input type="text" name="middle_name">
+            </div>
+            <div>
+                <label>Last Name:</label>
+                <input type="text" name="last_name" required>
+            </div>
+        </div>
+        
+        <label>Gender:</label>
+        <input type="text" class="input-field" name="gender" required>
+        
+        <label>Date of Birth:</label>
+        <input type="date" class="input-field" name="dob" required>
+        
+        <label>Phone Number:</label>
+        <input type="text" class="input-field" name="phone">
+        
+        <label>Home Address:</label>
+        <input type="text" class="input-field" name="home_address" required>
+        
+        <label>School Name:</label>
+        <input type="text" class="input-field" name="school_name" required>
+        
+        <label>Class Level (Form 1–4):</label>
+        <input type="text" class="input-field" name="class_level" required>
+        
+        <div class="button-group">
+            <button type="submit">SAVE</button>
+            <button type="reset">RESET</button>
+        </div>
+    </form>
+
+    <p><a href="dashboard.html">Back to Dashboard</a></p>
+</body>
+</html>
